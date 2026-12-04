@@ -17,16 +17,6 @@ Project Objectives
 - Explore Windows Protection History.
 - Document cybersecurity testing results.
 
-Lab Environment
-
-| Component                    -         Details |
-Host Operating System          -      Windows 
-Virtualization Software        -  Oracle VirtualBox 
-Testing Operating System       -    Windows 11 
-Additional Operating System    -    Kali Linux 
-Antivirus                      -  Microsoft Defender    
-Test Sample                    -   EICAR Test File 
-
 Tools Used
 
 1. Oracle VirtualBox
@@ -46,15 +36,6 @@ Testing Procedure
 6. Checked Windows Protection History.
 7. Captured screenshots for documentation.
 
-Test Results
-
-| Test               -          Result |
-
-EICAR Detection        -            Successful 
-Defender Alert         -          Displayed 
-Protection History     -     Detection entry visible 
-Event Details          -      Could not be expanded 
-Quarantine Status      -     Not independently verified 
 
 Screenshots:
 
