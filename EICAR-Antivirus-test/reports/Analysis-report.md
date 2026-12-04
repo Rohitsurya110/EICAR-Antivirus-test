@@ -27,19 +27,7 @@ The main objectives were:
 - Document cybersecurity testing results.
 - Create a cybersecurity portfolio project on GitHub.
 
- 3. Lab Environment
-
-| Component      -   Configuration |
-
- Host OS         -     Windows PC 
- Virtualization  -  Oracle VirtualBox 
- Test OS         -     Windows 11 VM 
- Additional VM   -       Kali Linux 
- Antivirus       -    Microsoft Defender 
- Test Sample     -        EICAR 
- Network         -    Isolated Windows VM 
-
- 4. Tools Used
+3. Tools Used
 
 1. Oracle VirtualBox
 2. Windows 11
@@ -48,7 +36,7 @@ The main objectives were:
 5. Windows Snipping Tool
 6. GitHub
 
-5. Testing Methodology
+4. Testing Methodology
 
 The following steps were performed:
 
@@ -62,24 +50,14 @@ The following steps were performed:
 8. Attempted to inspect the detected event.
 9. Prepared screenshots for project documentation.
 
-6. Test Results
 
-| Test Parameter       -        Observation |
-
- Antivirus             -     Microsoft Defender 
- EICAR Test            -      Performed 
- Detection Alert       -  Successfully displayed 
- Protection History    -  Detection entry visible 
- Event Details         -   Could not be expanded 
- Quarantine Status     -  Not independently verified 
-
-
- Result:
+Result:
 
 Microsoft Defender successfully detected the EICAR test pattern and displayed a threat detection alert.
 The detection entry was visible in Protection History. However, the event details could not be opened, so the quarantine action could not be independently confirmed.
 
-7. Screenshots and Evidence
+
+5. Screenshots and Evidence
 
 The following screenshots are intended to document the experiment.
 
@@ -88,7 +66,7 @@ The following screenshots are intended to document the experiment.
 - 03-detection-alert.png
 - 04-eicar-detection-history.png
 
-8. Security Observations
+6. Security Observations
 
 - EICAR is not real malware.
 - Microsoft Defender detected the EICAR test pattern.
@@ -97,14 +75,14 @@ The following screenshots are intended to document the experiment.
 - No real malicious software was used.
 - No actual exploitation or unauthorized access was performed.
 
-9. Conclusion
+7. Conclusion
 
 This project provided practical experience with basic antivirus testing using the EICAR test pattern.
 Microsoft Defender successfully detected the test pattern and displayed a security alert.
 The experiment helped demonstrate how antivirus software identifies a known test signature and how detection events can be reviewed through Windows Security.
 This project represents an introductory step toward learning malware analysis and cybersecurity.
 
-10. Future Improvements
+8. Future Improvements
 
 Possible future improvements include:
 
@@ -114,7 +92,7 @@ Possible future improvements include:
 - Exploring static malware analysis using harmless samples.
 - Learning safe penetration testing in isolated virtual environments.
 
-11. References
+9. References
 
 1. EICAR Official Website: https://www.eicar.org/
 2. Microsoft Defender Documentation: https://learn.microsoft.com/en-us/defender-endpoint/validate-antimalware
@@ -122,7 +100,7 @@ Possible future improvements include:
 4. Kali Linux: https://www.kali.org/
 5. GitHub: https://github.com/
 
-12. Disclaimer
+10. Disclaimer
 
 This project was conducted strictly for educational and cybersecurity awareness purposes.
 The EICAR test pattern is harmless and is not an actual computer virus.
