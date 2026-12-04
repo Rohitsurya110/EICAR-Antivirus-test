@@ -30,10 +30,15 @@ The main objectives were:
 3. Tools Used
 
 . Oracle VirtualBox
+
 . Windows 11
+
 . Microsoft Defender Antivirus
+
 . EICAR Test File
+
 . Windows Snipping Tool
+
 . GitHub
 
 4. Testing Methodology
