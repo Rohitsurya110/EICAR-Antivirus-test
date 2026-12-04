@@ -99,11 +99,11 @@ Possible future improvements include:
 
 9. References
 
-1. EICAR Official Website: https://www.eicar.org/
-2. Microsoft Defender Documentation: https://learn.microsoft.com/en-us/defender-endpoint/validate-antimalware
-3. Oracle VirtualBox: https://www.virtualbox.org/
-4. Kali Linux: https://www.kali.org/
-5. GitHub: https://github.com/
+- EICAR Official Website: https://www.eicar.org/
+- Microsoft Defender Documentation: https://learn.microsoft.com/en-us/defender-endpoint/validate-antimalware
+- Oracle VirtualBox: https://www.virtualbox.org/
+- Kali Linux: https://www.kali.org/
+- GitHub: https://github.com/
 
 10. Disclaimer
 
