@@ -29,31 +29,26 @@ The main objectives were:
 
 3. Tools Used
 
-. Oracle VirtualBox
-
-. Windows 11
-
-. Microsoft Defender Antivirus
-
-. EICAR Test File
-
-. Windows Snipping Tool
-
-. GitHub
+- Oracle VirtualBox
+- Windows 11
+- Microsoft Defender Antivirus
+- EICAR Test File
+- Windows Snipping Tool
+- GitHub
 
 4. Testing Methodology
 
 The following steps were performed:
 
-. Created a Windows 11 virtual machine.
-. Configured the virtual testing environment.
-. Opened Windows Security.
-. Verified Microsoft Defender real-time protection.
-. Used the EICAR test pattern.
-. Observed the antivirus detection alert.
-. Opened Windows Security Protection History.
-. Attempted to inspect the detected event.
-. Prepared screenshots for project documentation.
+- Created a Windows 11 virtual machine.
+- Configured the virtual testing environment.
+- Opened Windows Security.
+- Verified Microsoft Defender real-time protection.
+- Used the EICAR test pattern.
+- Observed the antivirus detection alert.
+- Opened Windows Security Protection History.
+- Attempted to inspect the detected event.
+- Prepared screenshots for project documentation.
 
 
 Result:
